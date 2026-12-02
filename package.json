@@ -1,0 +1,27 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "1.1.0",
+  "description": "AFK-бот для Minecraft на Node.js: Java (mineflayer) и Bedrock/Geyser (bedrock-protocol) — анти-AFK, авто-реконект, логи, скин",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "minecraft",
+    "afk",
+    "bot",
+    "mineflayer",
+    "bedrock",
+    "geyser"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bedrock-protocol": "^3.61.0",
+    "minecraft-data": "^3.119.0",
+    "mineflayer": "^4.39.0",
+    "pngjs": "^7.0.0"
+  }
+}

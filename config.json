@@ -1,0 +1,37 @@
+{
+  "platform": "auto",
+  "host": "eu3.freegamehost.xyz",
+  "port": 24326,
+  "username": "Уголёк",
+  "auth": "offline",
+  "password": "",
+  "version": "",
+
+  "skin": {
+    "enabled": true,
+    "file": "skin.png"
+  },
+
+  "bedrock": {
+    "version": ""
+  },
+
+  "authMe": {
+    "enabled": false,
+    "loginCommand": "/login {password}",
+    "registerFirst": false,
+    "registerCommand": "/register {password} {password}",
+    "delaySeconds": 4,
+    "triggers": ["login", "register", "войдите", "зарегистрир"]
+  },
+
+  "antiAfk": {
+    "minIntervalSeconds": 30,
+    "maxIntervalSeconds": 60,
+    "actions": ["jump", "look", "walk"]
+  },
+
+  "reconnectDelaySeconds": 10,
+  "logChat": false,
+  "healthPort": 3000
+}
